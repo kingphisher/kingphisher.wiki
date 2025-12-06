@@ -1,2 +1,4 @@
 # 2026
 - [ ] Obtain driver license
+- [ ] Learn trumpet
+- [ ] 1500+ Chess ELO rating
