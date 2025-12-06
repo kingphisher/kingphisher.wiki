@@ -1,1 +1,4 @@
-Welcome to the kingphisher wiki!
+- [ ] Climb cobra crack
+- [ ] 1800+ ELO chess rating
+- [ ] House with a system board
+- [ ] Play Tank! on the trumpet
