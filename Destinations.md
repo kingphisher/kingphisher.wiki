@@ -15,7 +15,12 @@
     - Penang
 
 # Want to Visit
-- 
+- Canada
+    - Quebec
+    - Banff
+    - Squamish
+- Switzerland
+- Spain
 
 
 # Visited
