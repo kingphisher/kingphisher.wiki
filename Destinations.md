@@ -22,8 +22,6 @@
 - Switzerland
 - Spain
 - France
-- Morocco
-
 
 # Visited
 - North America
