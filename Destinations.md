@@ -22,6 +22,7 @@
 - Switzerland
 - Spain
 - France
+- Morocco
 
 
 # Visited
