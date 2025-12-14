@@ -21,6 +21,7 @@
     - Squamish
 - Switzerland
 - Spain
+- France
 
 
 # Visited
