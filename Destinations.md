@@ -19,6 +19,7 @@
     - Quebec
     - Banff
     - Squamish
+    - Ottawa
 - Switzerland
 - Spain
 - France
