@@ -3,3 +3,4 @@
 - [ ] House with a system board
 - [ ] Play Tank! on the trumpet
 - [ ] Speak Chinese and Spanish
+- [ ] Own a dog
