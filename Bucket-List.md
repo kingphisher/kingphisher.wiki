@@ -2,3 +2,4 @@
 - [ ] 1800+ ELO chess rating
 - [ ] House with a system board
 - [ ] Play Tank! on the trumpet
+- [ ] Speak Chinese and Spanish
